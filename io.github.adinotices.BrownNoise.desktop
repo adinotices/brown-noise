@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Brown Noise
+Comment=Soft brown noise for focus and sleep
+Exec=/usr/bin/python3 -I @HOME@/.local/lib/brown-noise/brown_noise.py
+Icon=@HOME@/.local/share/icons/hicolor/256x256/apps/brown-noise.png
+Terminal=false
+Categories=AudioVideo;Audio;
+Keywords=noise;focus;sleep;sound;relax;
+StartupWMClass=io.github.adinotices.BrownNoise
